@@ -42,6 +42,11 @@ public class Corbata{
      * @return exitosa afirmación o negación del éxito
      */
     public boolean isExitosa(){
+        if (exitosa == false){
+            exitosa = true;
+        }else{
+            exitosa = false;
+        }
         return exitosa;
     }
     
@@ -54,19 +59,18 @@ public class Corbata{
     }
     
     /**
-     * Método que permite añadir el número de países a los que se exporta
-     * @param paises número de países
-     */
-    public void setNumeroPaisesExportada(int paises){
-        numeroPaisesExportada = paises;
-    }
-    
-    /**
      * Método que permite señalar si tiene éxito
      * @param tieneExito si tiene o no éxito
      */
     public void setExitosa(boolean tieneExito){
         exitosa = tieneExito;
+    }
+    
+    /**
+     * 
+     */
+    public void aumentoPaises(int paises){
+        numeroPaisesExportada = numeroPaisesExportada + paises;
     }
     
     /**
