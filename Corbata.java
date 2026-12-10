@@ -76,11 +76,10 @@ public class Corbata{
         String detalles = "Marca: " + nombreMarca + " | " + "Número de países: " + numeroPaisesExportada + " | " + "¿Exitosa? : ";
         if (exitosa == false){
             detalles = detalles + "No";
-            System.out.println(detalles);
         }else{
             detalles = detalles + "Sí";
-            System.out.println(detalles);
         }
+        System.out.println(detalles);
     }
     
     /**
