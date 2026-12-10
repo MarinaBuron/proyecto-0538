@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Corbata
+comment0.text=\r\n\ Describe\ los\ m\u00E9todos\ de\ la\ clase\ Corbata\r\n\ author\:\ Marina\r\n\ version\:\ 1.0\r\n
+comment1.params=laMarca\ numeroPaises\ esExitosa
+comment1.target=Corbata(java.lang.String,\ int,\ boolean)
+comment1.text=\r\n\ Constructor\ de\ la\ clase\ Corbata\r\n\ @param\ laMarca\ indica\ la\ marca\ de\ la\ corbata\r\n\ @param\ paises\ indica\ el\ n\u00FAmero\ de\ pa\u00EDses\ a\ los\ que\ se\ exporta\r\n\ @param\ esExitosa\ indica\ si\ la\ corbata\ tiene\ \u00E9xito\r\n
+comment2.params=
+comment2.target=java.lang.String\ getMarca()
+comment2.text=\r\n\ M\u00E9todo\ que\ devuelve\ el\ nombre\ de\ la\ marca\r\n\ @return\ el\ nombre\ de\ la\ marca\r\n
+comment3.params=
+comment3.target=int\ getPaisesExportada()
+comment3.text=\r\n\ M\u00E9todo\ que\ devuelve\ el\ n\u00FAmero\ de\ pa\u00EDses\ a\ los\ que\ se\ exporta\r\n\ @return\ numeroPaisesExportada\ el\ n\u00FAmero\ de\ pa\u00EDses\ a\ los\ que\ se\ exporta\r\n
+comment4.params=
+comment4.target=boolean\ isExitosa()
+comment4.text=\r\n\ M\u00E9todo\ que\ nos\ hace\ saber\ si\ la\ corbata\ es\ exitosa\r\n\ @return\ exitosa\ afirmaci\u00F3n\ o\ negaci\u00F3n\ del\ \u00E9xito\r\n
+comment5.params=marca
+comment5.target=void\ setMarca(java.lang.String)
+comment5.text=\r\n\ M\u00E9todo\ que\ permite\ escribir\ el\ nombre\ de\ la\ marca\r\n\ @param\ marca\ el\ nombre\ de\ la\ marca\r\n
+comment6.params=paises
+comment6.target=void\ setNumeroPaisesExportada(int)
+comment6.text=\r\n\ M\u00E9todo\ que\ permite\ a\u00F1adir\ el\ n\u00FAmero\ de\ pa\u00EDses\ a\ los\ que\ se\ exporta\r\n\ @param\ paises\ n\u00FAmero\ de\ pa\u00EDses\r\n
+comment7.params=tieneExito
+comment7.target=void\ setExitosa(boolean)
+comment7.text=\r\n\ M\u00E9todo\ que\ permite\ se\u00F1alar\ si\ tiene\ \u00E9xito\r\n\ @param\ tieneExito\ si\ tiene\ o\ no\ \u00E9xito\r\n
+numComments=8
