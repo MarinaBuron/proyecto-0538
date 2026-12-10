@@ -68,4 +68,31 @@ public class Corbata{
     public void setExitosa(boolean tieneExito){
         exitosa = tieneExito;
     }
+    
+    /**
+     * Método que imprime los detalles de la corbata por pantalla
+     */
+    public void imprimirDetalles(){
+        String detalles = "Marca: " + nombreMarca + " | " + "Número de países: " + numeroPaisesExportada + " | " + "¿Exitosa? : ";
+        if (exitosa == false){
+            detalles = detalles + "No";
+            System.out.println(detalles);
+        }else{
+            detalles = detalles + "Sí";
+            System.out.println(detalles);
+        }
+    }
+    
+    /**
+     * Método que devuelve los detalles de la corbata
+     */
+    public String getDetalles(){
+        String detalles = "Marca: " + nombreMarca + " | " + "Número de países: " + numeroPaisesExportada + " | " + "¿Exitosa? : "; 
+        if (exitosa == false){
+            detalles = detalles + "No";
+        }else{
+            detalles = detalles + "Sí";
+        }
+        return detalles;
+    }
 }
