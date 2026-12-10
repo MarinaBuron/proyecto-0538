@@ -1,8 +1,8 @@
 #BlueJ class context
 comment0.target=Corbata
 comment0.text=\r\n\ Describe\ los\ m\u00E9todos\ de\ la\ clase\ Corbata\r\n\ author\:\ Marina\r\n\ version\:\ 1.0\r\n
-comment1.params=laMarca\ numeroPaises\ esExitosa
-comment1.target=Corbata(java.lang.String,\ int,\ boolean)
+comment1.params=laMarca\ numeroPaises
+comment1.target=Corbata(java.lang.String,\ int)
 comment1.text=\r\n\ Constructor\ de\ la\ clase\ Corbata\r\n\ @param\ laMarca\ indica\ la\ marca\ de\ la\ corbata\r\n\ @param\ paises\ indica\ el\ n\u00FAmero\ de\ pa\u00EDses\ a\ los\ que\ se\ exporta\r\n\ @param\ esExitosa\ indica\ si\ la\ corbata\ tiene\ \u00E9xito\r\n
 comment2.params=
 comment2.target=java.lang.String\ getMarca()

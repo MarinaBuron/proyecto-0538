@@ -15,10 +15,10 @@ public class Corbata{
      * @param paises indica el número de países a los que se exporta
      * @param esExitosa indica si la corbata tiene éxito
      */
-    public Corbata (String laMarca, int numeroPaises, boolean esExitosa){
+    public Corbata (String laMarca, int numeroPaises){
         nombreMarca = laMarca;
         numeroPaisesExportada = numeroPaises;
-        exitosa = esExitosa;
+        exitosa = true;
     }
     
     /**
